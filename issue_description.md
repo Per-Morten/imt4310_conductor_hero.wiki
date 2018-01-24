@@ -16,7 +16,7 @@ Also remember to state what the consequences are, is the game crashing, or is it
 ### Task
 The exact detail level of the task depends a bit on who you are writing it for. If you are writing it for yourself or it is obvious what should be done, you don't need to be as detailed. However, in general prefer to keep it relatively detailed. Also try to keep the task specific, so that we can know when we are done. 
 
-### Suggestion (unsure about this one)
+### Suggestion
 Something you think should be done differently, or should be added, add one here as a reminder?
 
 ### Related Issues
@@ -31,7 +31,7 @@ Add a label to the issue, so we can more easily categorize it.
 Mostly the labels we will be using for issues are:
 * task
 * bug
-* suggestion (?)
+* suggestion
 
 Also add a priority label if applicable. By default all issues are "medium" priority, however, if something isn't very important, give it a low priority label.  
 Additionally critical label can be used to identify critical issues to be dealt with. These are stuff like game breaking bugs (crashing, hanging, corrupting files etc), or tasks that needs to be done for the game to function. Basically, setting something to critical means: "Drop whatever you are doing, and fix this!"
